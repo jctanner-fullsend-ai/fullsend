@@ -39,7 +39,7 @@ env:
   # production runs.
   # applier-branch-namespace: the seeded fullsend-ai/agents main enforces it.
   # fetch-allowlist-gate: the job runs this checkout's fullsend, which has the gate.
-  DEFAULT_CAPABILITIES: runner-secret-overlay-guard,applier-branch-namespace,fetch-allowlist-gate
+  DEFAULT_CAPABILITIES: runner-secret-overlay-guard,applier-branch-namespace,fetch-allowlist-gate,inference-gateway
   # For a dispatch with explicit features; shards set their own in shards.txt.
   DEFAULT_WORKERS: "2"
   DEFAULT_RUNNERS: "4"
